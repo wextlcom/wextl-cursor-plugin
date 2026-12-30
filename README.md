@@ -4,6 +4,18 @@ WEXTL runs workflows: a trigger, then steps (nodes) that work with your apps. Th
 
 Test runs show in your run history and use run credits. You don't need a plan to connect, build or test. Turning a workflow on needs a paid plan that includes MCP access.
 
+## What it can do in your name
+
+Cursor (Grok Build) acts with your WEXTL rights, in the one organization you pick, and only with the groups you allow when you connect. Its WEXTL tools can:
+
+- **Send**: run your workflows and test their steps. A run sends data to the apps the workflow uses, for example a message, an email or a new record. It can also email an invitation to people you name.
+- **Publish**: put a workflow live, turn it on or off, set when it runs, or go back to an earlier live version.
+- **Delete**: delete workflows and their steps, credentials, databases and their rows, functions, structures, variables, webhooks, folders, tags and teams, or replace a draft. It can stop a run and cancel an invitation or an import.
+- **Pay**: no tool pays or charges anyone. A workflow you build can use an app that moves money, such as a payment app, and a run does what its steps say.
+- **Change access**: share a workflow or end a share, move items to another team, invite people, change organization and team roles, and remove members.
+
+The tools that delete or change access are marked as destructive, so Cursor (Grok Build) can ask you first. The server tells Cursor (Grok Build) to go live only after your yes. Connected apps in WEXTL shows what was done, and you can disconnect it at any time.
+
 ## Install
 
 Install WEXTL from the Cursor (Grok Build) marketplace, or add the server by hand in mcp.json:
