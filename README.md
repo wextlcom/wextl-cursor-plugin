@@ -14,6 +14,8 @@ Cursor (Grok Build) acts with your WEXTL rights, in the one organization you pic
 - **Pay**: no tool pays or charges anyone. A workflow you build can use an app that moves money, such as a payment app, and a run does what its steps say.
 - **Change access**: share a workflow or end a share, move items to another team, invite people, change organization and team roles, and remove members.
 
+Some answers are written by another AI model, not by Cursor (Grok Build): Auto-fix (`fix_workflow`) writes a proposed fix for a failed run, and an AI Agent step set to the built-in model writes its output when a run or a test runs it. WEXTL runs these on models from Anthropic and OpenAI, uses your workspace AI credits, and a person approves a fix before it goes live.
+
 The tools that delete or change access are marked as destructive, so Cursor (Grok Build) can ask you first. The server tells Cursor (Grok Build) to go live only after your yes. Connected apps in WEXTL shows what was done, and you can disconnect it at any time.
 
 ## Install
